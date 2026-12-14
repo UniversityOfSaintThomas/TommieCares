@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Taking_Time_Off_Reasons__c</fullName>
+    <description>Used for a retention initiative</description>
+    <externalId>false</externalId>
+    <label>Outreach Substatus</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Outreach_Outcome__c</controllingField>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>1-Credit Waived</fullName>
+                <default>false</default>
+                <label>1-Credit Waived</label>
+            </value>
+            <value>
+                <fullName>Auto-Close</fullName>
+                <default>false</default>
+                <label>Auto-Close</label>
+            </value>
+            <value>
+                <fullName>Financial</fullName>
+                <default>false</default>
+                <label>Financial</label>
+            </value>
+            <value>
+                <fullName>GPA Improvement</fullName>
+                <default>false</default>
+                <label>GPA Improvement</label>
+            </value>
+            <value>
+                <fullName>Health Issue</fullName>
+                <default>false</default>
+                <label>Health Issue</label>
+            </value>
+            <value>
+                <fullName>Incomplete Class</fullName>
+                <default>false</default>
+                <label>Incomplete Class</label>
+            </value>
+            <value>
+                <fullName>Military</fullName>
+                <default>false</default>
+                <label>Military</label>
+            </value>
+            <value>
+                <fullName>Needed Business 200</fullName>
+                <default>false</default>
+                <label>Needed Business 200</label>
+            </value>
+            <value>
+                <fullName>Needed Language Waiver</fullName>
+                <default>false</default>
+                <label>Needed Language Waiver</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Petition on Studies</fullName>
+                <default>false</default>
+                <label>Petition on Studies</label>
+            </value>
+            <value>
+                <fullName>Service</fullName>
+                <default>false</default>
+                <label>Service</label>
+            </value>
+            <value>
+                <fullName>Substitution/Amendment</fullName>
+                <default>false</default>
+                <label>Substitution/Amendment</label>
+            </value>
+            <value>
+                <fullName>Transferred In Final Course</fullName>
+                <default>false</default>
+                <label>Transferred In Final Course</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Taking time off</controllingFieldValue>
+            <valueName>Financial</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Taking time off</controllingFieldValue>
+            <valueName>Health Issue</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Taking time off</controllingFieldValue>
+            <valueName>Military</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Taking time off</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Taking time off</controllingFieldValue>
+            <valueName>Service</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

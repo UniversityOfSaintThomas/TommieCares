@@ -28,14 +28,20 @@
                 <label>Student</label>
             </value>
             <value>
-                <fullName>Other</fullName>
+                <fullName>Community Member</fullName>
                 <default>false</default>
-                <label>Other</label>
+                <label>Community Member</label>
             </value>
             <value>
                 <fullName>Anonymous</fullName>
                 <default>false</default>
                 <label>Anonymous</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Other</label>
             </value>
         </valueSetDefinition>
     </valueSet>

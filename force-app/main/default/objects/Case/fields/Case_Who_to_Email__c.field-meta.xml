@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Who_to_Email__c</fullName>
+    <description>Determines the email address to send notification to based on type of Community Concern Who Type</description>
+    <externalId>false</externalId>
+    <formula>CASE(Community_Concern_Who_Type__c, 
+&quot;Student&quot;, &quot;deanstudents@stthomas.edu&quot;, 
+&quot;Faculty&quot;, &quot;askhr@stthomas.edu&quot;, 
+&quot;Staff&quot;, &quot;askhr@stthomas.edu&quot;, 
+&quot;Other&quot;, &quot;askhr@stthomas.edu&quot;, 
+&quot;&quot;)</formula>
+    <inlineHelpText>Determines the email address to send notification to based on type of Community Concern Who Type</inlineHelpText>
+    <label>Case Who to Email</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

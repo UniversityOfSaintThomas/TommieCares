@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Academic_Record_Review__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>4	The student’s appeal demonstrates critical self-reflection and provides specific, concrete and achievable solutions for moving forward.
+2	The student’s appeal provides an adequate response, but it lacks critical self-reflection, and the solutions are vague and/or overly ambitious.
+0	The student’s appeal is vague and unfocused. It provides no evidence of reflection and does not offer realistic strategies for improving academic standing.</inlineHelpText>
+    <label>Academic Record Review</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>X0to4RatingScale</valueSetName>
+    </valueSet>
+</CustomField>

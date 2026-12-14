@@ -138,14 +138,14 @@ export default class TellSomeoneTitleIxIncidentReportLwc extends LightningElemen
                 if (this.reporterTypeOptions.length > 0 && this.tellSomeoneReportType && !this.titleIxIncidentFormValues.reporter_type_custom) {
                     for (let i = 0; i < this.reporterTypeOptions.length; i++) {
                         if (this.reporterTypeOptions[i].label.toLowerCase().includes(this.tellSomeoneReportType.toLowerCase())) {
-                            this.reporterType = this.reporterTypeOptions[i].value;
-                            this.titleIxIncidentFormValues.reporter_type_custom = this.reporterTypeOptions[i].label;
+                            this.reporterType = this.reporterTypeOptions[i].value; //reporterType is used for Id reference only
+                            this.titleIxIncidentFormValues.reporter_type_custom = this.reporterTypeOptions[i].label; //using reporter_type_custom for submitting label here because api does not accept Id value for reporterType
                             break;
                         } else {
-                            let otherType = _reporterTypeOptions.find((typeOption) => typeOption.label.toLowerCase() === 'community member');
+                            let otherType = _reporterTypeOptions.find((typeOption) => typeOption.label.toLowerCase() === 'other');
                             if (otherType) {
-                                this.reporterType = otherType.value;
-                                this.titleIxIncidentFormValues.reporter_type_custom = otherType.label;
+                                this.reporterType = otherType.value; //reporterType is used for Id reference only
+                                this.titleIxIncidentFormValues.reporter_type_custom = otherType.label; //using reporter_type_custom for submitting label here because api does not accept Id value for reporterType
                             }
                         }
                     }
@@ -174,12 +174,12 @@ export default class TellSomeoneTitleIxIncidentReportLwc extends LightningElemen
         let eventValueHtml = event.target.value;
         // eslint-disable-next-line default-case
         switch (event.currentTarget.dataset.selecttype) {
-            case "reportertype":
-                this.reporterType = eventValue;
-                // eslint-disable-next-line no-case-declarations
-                let reporterTypeLabel = this.reporterTypeOptions.find((typeOption) => typeOption.value === eventValue);
-                this.titleIxIncidentFormValues.reporter_type_custom = reporterTypeLabel.label;
-                break;
+            // case "reportertype":
+            //     this.reporterType = eventValue;
+            //     // eslint-disable-next-line no-case-declarations
+            //     let reporterTypeLabel = this.reporterTypeOptions.find((typeOption) => typeOption.value === eventValue);
+            //     this.titleIxIncidentFormValues.reporter_type_custom = reporterTypeLabel.label;
+            //     break;
             case "anonymousreporting":
                 this.iUnderstandTheStatementAboutAnonymousSelect = eventValueHtml;
                 this.titleIxIncidentFormValues.i_understand_the_statement_about_anonymous_r = eventValueHtml.includes("true");
